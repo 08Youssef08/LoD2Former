@@ -19,14 +19,10 @@ This repository provides two prepared multi-modal datasets used to evaluate LoD2
 * **Preprocessing:** Backgrounds cleaned using Depth Anything v2 + Segment Anything v2 (SAM v2)
 
 **Content:**
-
+High-resolution tiled aerial imagery featuring individual building rooftops, annotated according to Level of Detail 2 (LoD2) standards using precise polygon labels stored in NumPy (.npy) format. The dataset also includes corresponding 3D point cloud data in .xyz format, aligned modalities. Both background-free and original-background versions are provided in separate folders.
 * **Roof-Intuitive :** 3,469 samples with near-complete point sampling (~10,000 points per building).
 * **Tallinn Subset :** 2,840 samples representing city-scale sparse airborne LiDAR with real-world noise and gaps.
-* **Designed for:**
-    * 3D Wireframe Reconstruction
-    * Multi-modal Fusion
-    * Urban Morphology Analysis
-    * LoD2 Building Modeling
+
 
 **Dataset:** [https://github.com/08Youssef08/LoD2-Former](https://github.com/08Youssef08/LoD2-Former)  
 **Paper (ISPRS Congress 2026):** Link will be provided upon publication
@@ -48,7 +44,7 @@ Use Issues to report data inconsistencies or annotation errors. We encourage com
 
 ## Contributors
 
-**v1.0.0.0 — LoD2-Former Team**
+**v1.0.0.0 — The Team**
 
 * Youssef Abdelhedi, Daniel Panangian, Chaikal Amrullah, Houda Chaabouni-Chouayakh, Ksenia Bittner  
     [German Aerospace Center (DLR), Digital Research Center of Sfax, Higher School of Communication of Tunis]
